@@ -77,3 +77,19 @@ Education. Technology. Hope.
 ## Project Vision
 
 Building a modern, accessible, and engaging Islamic educational platform for future generations.
+
+
+
+## Innovation and Intellectual Property
+
+Shabab Al-Amal is more than a conventional Islamic educational application. It is an evolving digital ecosystem that combines education, student engagement, personal development, gamification, and community interaction.
+
+The features and screenshots presented in this repository represent only a portion of the project's broader vision and capabilities.
+
+Certain distinctive features, innovative concepts, internal mechanisms, and future development plans are intentionally kept confidential to protect intellectual property, preserve the project's competitive advantage, and maintain platform security and user privacy.
+
+The project is under active development, with ambitions to expand its educational capabilities and deliver a comprehensive digital learning experience.
+
+Selected independent software components may be released as open source following appropriate security and intellectual property reviews.
+
+The long-term vision is to establish Shabab Al-Amal as a sustainable, innovative, and accessible educational ecosystem serving Arabic-speaking communities worldwide.
