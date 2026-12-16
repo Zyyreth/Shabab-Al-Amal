@@ -93,3 +93,16 @@ The project is under active development, with ambitions to expand its educationa
 Selected independent software components may be released as open source following appropriate security and intellectual property reviews.
 
 The long-term vision is to establish Shabab Al-Amal as a sustainable, innovative, and accessible educational ecosystem serving Arabic-speaking communities worldwide.
+
+
+---
+
+## Copyright & Intellectual Property
+
+© 2026 Shabab Al-Amal (شباب الأمل). All rights reserved.
+
+This repository is a public showcase, not an open-source project.
+
+Original designs, branding, screenshots, and documentation are protected by applicable intellectual property laws.
+
+For usage restrictions and permissions, see the [LICENSE](./LICENSE) file.
