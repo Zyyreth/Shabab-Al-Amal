@@ -50,7 +50,7 @@ This repository serves as a public project showcase and documentation page. The 
 
 Developer
 
-Zuber-V
+Zyyreth
 
 Education. Technology. Hope.
 
