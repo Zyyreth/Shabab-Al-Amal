@@ -53,3 +53,27 @@ Developer
 Zuber-V
 
 Education. Technology. Hope.
+
+
+## Application Screenshots
+
+### Age-Based Learning Interfaces
+![Children Themes](children-themes.png)
+![Youth Themes](youth-themes.png)
+
+### Prayer Times and Digital Tasbih
+![Prayer Times](prayer-times.png)
+![Prayer and Tasbih](prayer-and-tasbih.png)
+
+### Daily Activities and Adhkar
+![Calendar and Adhkar](calendar-and-adhkar.png)
+
+### Noor Rewards and Achievements
+![Noor Achievements](noor-achievements.png)
+![Rewards and Grades](rewards-and-grades.png)
+
+---
+
+## Project Vision
+
+Building a modern, accessible, and engaging Islamic educational platform for future generations.
