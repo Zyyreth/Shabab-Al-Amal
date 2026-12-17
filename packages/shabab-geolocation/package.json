@@ -1,0 +1,18 @@
+{
+  "name": "shabab-geolocation",
+  "version": "0.1.0",
+  "description": "Lightweight browser geolocation observer with permission handling and location tracking",
+  "main": "index.mjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "Zyyreth",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zyyreth/Shabab-Al-Amal.git",
+    "directory": "packages/shabab-geolocation"
+  }
+}
